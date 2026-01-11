@@ -1,0 +1,586 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #000000 !important;
+    color: #b85c5c;
+    font-family: "Segoe UI", Arial, sans-serif;
+    letter-spacing: 0.4px;
+}
+* {
+    background-color: transparent !important;
+}
+.fog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/fog.png') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.palatte {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/palatte.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+
+.palatte2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/palatte2.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.psix1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/psix1.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.psix2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/psix2.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.psix3 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/psix3.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.coridor2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/coridor2.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.coridor3 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/coridor3.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.coridor4 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/coridor4.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.coridor5 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/coridor5.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.semia1{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/semia1.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.les{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/les.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.car{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/car.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.85;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.siluet {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/siluet.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.medved {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/medved.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.sarai {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/sarai.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.sarai1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/sarai1.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.nechto1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/nechto1.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.face1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/face1.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.colodec {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/colodec.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.bumaga {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/bumaga.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.boy {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/boy.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.coridor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/coridor.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.cabinet {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/cabinet.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.nechto {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/nechto.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 12s ease-in-out infinite;
+    z-index: 2;
+}
+.bible {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/bible.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade 3s ease-in-out infinite;
+    z-index: 2;
+}
+.gazeta {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/gazeta.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade --3s ease-in-out infinite;
+    z-index: 2;
+}
+.diary {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../img/diary.jpg') no-repeat center;
+    background-size: cover;
+    opacity: 0.25;
+    pointer-events: none;
+    animation: fogFade --3s ease-in-out infinite;
+    z-index: 2;
+}
+
+@keyframes fogFade {
+    0%, 100% { opacity: 0.15; }
+    50% { opacity: 0.35; }
+}
+@keyframes fogMove {
+    from { background-position: 0 0; }
+    to   { background-position: 2000px 2000px; }
+}
+
+
+.header {
+    background: rgba(0,0,0,0.65) !important;
+    border-bottom: 1px solid #220000;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.header img {
+    height: 42px;
+    filter: brightness(0.7) contrast(2);
+}
+
+.menu a {
+    color: #8a4a4a;
+    text-decoration: none;
+    margin-right: 16px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.menu a:hover {
+    color: #ff2a2a;
+    text-shadow: 0 0 8px #8a0000;
+}
+
+.container {
+    padding: 25px;
+    text-align: center;
+}
+
+.text-block {
+    background: rgba(0,0,0,0.55) !important;
+    border: 1px solid #330000;
+    border-radius: 7px;
+    padding: 24px;
+    backdrop-filter: blur(2px);
+    max-width: auto 
+    color: #c47a7a;
+    text-align: center;
+    
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: normal;
+    color: #b30000;
+    text-shadow: 0 0 8px #550000;
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+}
+.meta {
+    text-align: center;
+    font-size: 14px;
+    color: #703030;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(180, 0, 0, 0.4);
+    padding-bottom: 15px;
+}
+
+.choices {
+    margin: 25px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 460px;
+    align-items: center;
+
+}
+
+
+.choice {
+    padding: 14px 18px;
+    background: rgba(20,0,0,0.6) !important;
+    border: 1px solid #550000;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #d27a7a;
+    font-size: 18px;
+    transition: 0.25s ease;
+    animation: buttonPulse 2.4s infinite;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+@keyframes buttonPulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.015); }
+    100% { transform: scale(1); }
+}
+
+.choice:hover {
+    background: rgba(90,0,0,0.6) !important;
+    border-color: #aa0000;
+    color: #ff9696;
+    letter-spacing: 0.7px;
+    text-shadow: 0 0 8px #c20000;
+}
+
+.choice:active {
+    transform: scale(0.97);
+    background: rgba(120,0,0,0.7) !important;
+}
+
+.far-silhouette {
+    background: url("../img/silhouette.png") bottom center no-repeat;
+    background-size: contain;
+    position: fixed;
+    width:100%; height:100%;
+    opacity:0;
+    pointer-events:none;
+    animation: farSil 10s infinite;
+}
+@keyframes farSil {
+    0%, 80% { opacity:0; }
+    81% { opacity:0.35; }
+    82% { opacity:0; }
+}
+
+.face-jump {
+    background: url("Project/img/face1.jpg") center/cover no-repeat;
+    position: fixed;
+    width:100%; height:100%;
+    opacity:0;
+    pointer-events:none;
+    animation: faceJump 13s infinite;
+}
+@keyframes faceJump {
+    0%, 92% { opacity:0; transform:scale(1); }
+    93%     { opacity:1; transform:scale(1.6); }
+    94%     { opacity:0; }
+}
+
+.eyes-left {
+    background: url("Project/img/eye.jpg") left center no-repeat;
+    background-size:contain;
+    position:fixed;
+    width:40%; height:100%;
+    opacity:0;
+    pointer-events:none;
+    animation: eyeAnim 15s infinite;
+}
+@keyframes eyeAnim {
+    0%, 93% { opacity:0; }
+    94%     { opacity:0.7; }
+    95%     { opacity:0; }
+}
+.choice.danger {
+    background: rgba(60, 0, 0, 0.6) !important;
+    border-color: #8a0000;
+    color: #ff9a9a;
+    animation: dangerPulse 1.6s infinite;
+}
+
+@keyframes dangerPulse {
+    0% {
+        box-shadow: 0 0 4px #4a0000;
+    }
+    50% {
+        box-shadow: 0 0 14px #b00000;
+    }
+    100% {
+        box-shadow: 0 0 4px #4a0000;
+    }
+}
+
+.choice.danger:hover {
+    background: rgba(120, 0, 0, 0.75) !important;
+    border-color: #ff0000;
+    text-shadow: 0 0 8px #ff2a2a;
+}
+.danger-chapter .choices {
+    animation: choicesShake 0.18s infinite;
+}
+@keyframes choicesShake {
+    0%   { transform: translate(0); }
+    25%  { transform: translate(1px, -1px); }
+    50%  { transform: translate(-1px, 1px); }
+    75%  { transform: translate(1px, 1px); }
+    100% { transform: translate(0); }
+}
+.danger-chapter .choice {
+    animation: none;
+}
+.audio-corner{
+    position: fixed;
+    right: 10px;
+    width: 10px;
+    bottom: 180px;
+    opacity:0.7;
+    z-index: 1000;
+}
+.audio-corner:hover{
+    opacity: 1;
+}
